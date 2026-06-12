@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / local workspace
+.idea/
+.vscode/
+
+# Local agent / assistant context
+Agents.md
+AGENTS.md
+agents.md
+.agents/
+.codex/
+
+# Backups and archived versions
+副本/
+*.zip
+*.rar
+*.7z
+
+# Environment and system files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Build / temporary files
+build/
+dist/
+*.egg-info/
+~$*
+*.tmp
+*.bak
